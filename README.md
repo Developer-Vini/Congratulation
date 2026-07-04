@@ -1,31 +1,31 @@
 # Congratulation - Landing Page
 
-This is a simple landing page for a ride-sharing service called "Congratulation". The page is designed to showcase the service's features and encourage users to sign up.
+Esta é uma landing page simples para um serviço de caronas chamado "Congratulation". A página foi projetada para mostrar os recursos do serviço e incentivar os usuários a se cadastrarem.
 
-## Features
+## Características
 
-- Clean and modern design
-- Responsive layout
-- Custom fonts (Poppins, Montserrat, Nunito)
-- Simple navigation with header links
-- Call-to-action button for sign-up
+- Design limpo e moderno
+- Layout responsivo
+- Fontes personalizadas (Poppins, Montserrat, Nunito)
+- Navegação simples com links no cabeçalho
+- Botão de chamada para ação (cadastro)
 
-## Technologies Used
+## Tecnologias Utilizadas
 
 - HTML5
 - CSS3
 - Google Fonts
 
-## How to Use
+## Como Usar
 
-1. Clone the repository:
+1. Clone o repositório:
    ```bash
    git clone https://github.com/Developer-Vini/Congratulation.git
    ```
 
-2. Open the `index.html` file in your web browser.
+2. Abra o arquivo `index.html` no seu navegador web.
 
-## Project Structure
+## Estrutura do Projeto
 
 ```
 Congratulation/
@@ -36,6 +36,6 @@ Congratulation/
 └── README.md
 ```
 
-## License
+## Licença
 
-This project is open source and available under the [MIT License](LICENSE).
+Este projeto é de código aberto e está disponível sob a [Licença MIT](LICENSE).
